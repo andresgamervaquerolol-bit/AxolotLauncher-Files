@@ -251,10 +251,10 @@
         }
       ],
       "createdAt": "2026-12-03T16:49:36.027Z",
-      "updatedAt": "2026-12-03T17:07:02.580Z",
+      "updatedAt": "2026-12-03T17:42:24.407Z",
       "name": "AxolotUHC",
       "creator": "Axolot Creators",
-      "description": "Sin regeneración natural de vida, con el borde cerrándose y un solo objetivo: ser el último en pie. Consigue tus recursos, arma tu estrategia y cura tus heridas solo con manzanas de oro o pociones. Un error te deja fuera",
+      "description": "Sin regeneración natural de vida, con el borde cerrandose y un solo objetivo: ser el último en pie. Consigue tus recursos, arma tu estrategia y cura tus heridas solo con manzanas de oro o pociones. Un error te deja fuera",
       "minecraftVersion": "1.21.11",
       "modLoader": "fabric",
       "loaderVersion": "0.20.1",
@@ -262,7 +262,8 @@
       "active": true,
       "allowedUsers": [
         "zLetsVase",
-        "Shadowdmxss"
+        "Shadowdmxss",
+        "angelBZ1"
       ],
       "folders": [
         "mods"
