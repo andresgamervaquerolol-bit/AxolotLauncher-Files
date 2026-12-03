@@ -248,23 +248,28 @@
           "size": 1403982,
           "url": "https://andresgamervaquerolol-bit.github.io/AxolotLauncher-Files/files/f_ddea73ff178e__axolotuhc-1.0.0.jar",
           "uploadedAt": "2026-12-03T16:50:32.115Z"
+        },
+        {
+          "id": "f_4b7c36570b11",
+          "name": "blocktop-games-2.0.1+1.21.11-fabric.jar",
+          "path": "mods",
+          "category": "mod",
+          "size": 3718065,
+          "url": "https://andresgamervaquerolol-bit.github.io/AxolotLauncher-Files/files/f_4b7c36570b11__blocktop-games-2.0.1_1.21.11-fabric.jar",
+          "uploadedAt": "2026-12-03T18:27:06.960Z"
         }
       ],
       "createdAt": "2026-12-03T16:49:36.027Z",
-      "updatedAt": "2026-12-03T17:42:24.407Z",
+      "updatedAt": "2026-12-03T18:33:59.239Z",
       "name": "AxolotUHC",
       "creator": "Axolot Creators",
-      "description": "Sin regeneración natural de vida, con el borde cerrandose y un solo objetivo: ser el último en pie. Consigue tus recursos, arma tu estrategia y cura tus heridas solo con manzanas de oro o pociones. Un error te deja fuera",
+      "description": "Sin regeneración natural de vida, con el borde cerrandose y un solo objetivo: ser el último en pie. Consigue tus recursos, arma tu estrategia y cura tus heridas solo con manzanas de oro o pociones.",
       "minecraftVersion": "1.21.11",
       "modLoader": "fabric",
       "loaderVersion": "0.20.1",
       "javaVersion": 21,
       "active": true,
-      "allowedUsers": [
-        "zLetsVase",
-        "Shadowdmxss",
-        "angelBZ1"
-      ],
+      "allowedUsers": [],
       "folders": [
         "mods"
       ]
