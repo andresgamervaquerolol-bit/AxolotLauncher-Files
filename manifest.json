@@ -200,7 +200,7 @@
         }
       ],
       "createdAt": "2026-10-22T00:57:53.849Z",
-      "updatedAt": "2026-11-19T16:53:11.368Z",
+      "updatedAt": "2026-12-03T16:52:39.166Z",
       "name": "AxolotSafio 4",
       "description": "",
       "minecraftVersion": "1.21.1",
@@ -215,8 +215,58 @@
       "folders": [
         "mods"
       ],
+      "allowedUsers": [
+        "zLetsVase"
+      ],
       "animatedLogoUrl": null,
       "soundUrl": null
+    },
+    {
+      "id": "inst_6ce47be8a9e6",
+      "slug": "axolotuhc-a9e6",
+      "iconUrl": null,
+      "sidebarIconUrl": null,
+      "animatedLogoUrl": null,
+      "staticImageUrl": "https://andresgamervaquerolol-bit.github.io/AxolotLauncher-Files/visuals/inst_6ce47be8a9e6__v_d03c8246c8d5.png",
+      "animatedImageUrl": null,
+      "soundUrl": null,
+      "files": [
+        {
+          "id": "f_f147f681556a",
+          "name": "fabric-api-0.141.6+1.21.11 (1).jar",
+          "path": "mods",
+          "category": "mod",
+          "size": 2426039,
+          "url": "https://andresgamervaquerolol-bit.github.io/AxolotLauncher-Files/files/f_f147f681556a__fabric-api-0.141.6_1.21.11 _1_.jar",
+          "uploadedAt": "2026-12-03T16:50:24.541Z"
+        },
+        {
+          "id": "f_ddea73ff178e",
+          "name": "axolotuhc-1.0.0.jar",
+          "path": "mods",
+          "category": "mod",
+          "size": 1403982,
+          "url": "https://andresgamervaquerolol-bit.github.io/AxolotLauncher-Files/files/f_ddea73ff178e__axolotuhc-1.0.0.jar",
+          "uploadedAt": "2026-12-03T16:50:32.115Z"
+        }
+      ],
+      "createdAt": "2026-12-03T16:49:36.027Z",
+      "updatedAt": "2026-12-03T17:07:02.580Z",
+      "name": "AxolotUHC",
+      "creator": "Axolot Creators",
+      "description": "Sin regeneración natural de vida, con el borde cerrándose y un solo objetivo: ser el último en pie. Consigue tus recursos, arma tu estrategia y cura tus heridas solo con manzanas de oro o pociones. Un error te deja fuera",
+      "minecraftVersion": "1.21.11",
+      "modLoader": "fabric",
+      "loaderVersion": "0.20.1",
+      "javaVersion": 21,
+      "active": true,
+      "allowedUsers": [
+        "zLetsVase",
+        "Shadowdmxss"
+      ],
+      "folders": [
+        "mods"
+      ]
     }
   ],
   "news": [
